@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010302-C653-SpencerSzemerediTrotterPlanarUnitDistanceUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "95e718c7c0646220c9dfe44b0c337217126c654fa386b201287c7cc466c792fb",
+      "source": {
+        "revision": "2369d26b775f849e12be91e591c91a0c40927e7a",
+        "path": "README.md",
+        "sha256": "853bb3a3d004eca29d12ce91450200a441e3bfada0039a59194e82c99a5b97a6",
+        "authors": [
+          "Joel Spencer",
+          "Endre Szemerédi",
+          "William T. Trotter Jr."
+        ],
+        "locator": "Printed p. 293, abstract and Section 1, the improved upper bound for the maximum number of planar unit-distance pairs",
+        "prior_credit": "Spencer, Szemerédi and Trotter prove the incidence upper bound. Enlarging the absolute constant absorbs finitely many positive sizes."
+      },
+      "reading": {
+        "en": {
+          "statement": "There is a constant $C>0$ such that $f_2(n)\\le Cn^{4/3}$ for every positive integer $n$.",
+          "title": "Spencer–Szemerédi–Trotter upper bound for planar unit distances",
+          "value": "The target isolates the historical four-thirds exponent bound."
+        },
+        "zh": {
+          "statement": "存在常数 $C>0$，使得对每个正整数 $n$，都有 $f_2(n)\\le Cn^{4/3}$。",
+          "title": "平面单位距离数的 Spencer–Szemerédi–Trotter 上界",
+          "value": "目标刻画指数为三分之四的经典上界。"
+        }
+      }
+    }
+  }
 }
